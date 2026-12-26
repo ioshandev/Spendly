@@ -148,6 +148,35 @@ label.f{display:grid;gap:6px;margin-bottom:12px;font-size:.8rem;font-weight:600;
 @keyframes pop{from{opacity:0;transform:translate(-50%,12px) scale(.9)}}
 .hint{font-size:.78rem;color:var(--mute);margin-top:8px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-delay:0s!important;transition-duration:.01ms!important}}
+
+/* Spendly 2.0 — premium lavender banking redesign */
+:root{--a:#7138d1;--r:22px;--bg:#f4f1fc;--card:rgba(255,255,255,.88);--ink:#211b32;--mute:#817a91;--line:#e9e2f5;--grad:linear-gradient(135deg,#8b4de0 0%,#5424b8 100%);--disp:'Bricolage Grotesque',system-ui,sans-serif}
+[data-theme=dark]{--bg:#100d19;--card:#1c1728;--ink:#f6f1ff;--mute:#aaa0bb;--line:#332943;--grad:linear-gradient(135deg,#9b63f1,#602fc0)}
+body{background:radial-gradient(ellipse at 12% -8%,rgba(172,139,245,.24),transparent 36%),radial-gradient(ellipse at 100% 22%,rgba(202,185,248,.2),transparent 30%),var(--bg);font-size:14px}
+.app{max-width:1120px;padding:0 28px calc(110px + env(safe-area-inset-bottom))}
+.top{padding:22px 0 20px;background:transparent;backdrop-filter:none}
+.brand{font-size:1.55rem;letter-spacing:-.045em}.brand img{width:38px;height:38px;border-radius:13px;box-shadow:0 7px 18px #7138d133}
+.acts{gap:10px}.ib{width:44px;height:44px;border-radius:15px;box-shadow:0 5px 18px #38205b0b}
+main{max-width:100%}.page{gap:18px;padding-top:8px}.page.on>*{animation:rise .42s var(--ease) both}
+h1{font-size:2.1rem;letter-spacing:-.055em}.sub{font-size:.9rem;color:var(--mute)}
+.section-kicker{font-size:.68rem;letter-spacing:.14em;font-weight:800;color:var(--mute);margin:0 0 -10px 2px}
+.bal{border-radius:28px;padding:27px 30px;min-height:178px;background:linear-gradient(115deg,#6330c2 0%,#8e55e5 58%,#a77af0 100%);box-shadow:0 20px 42px -20px #6934bd88}
+.bal::before{right:-45px;top:-145px;width:390px;height:390px;background:radial-gradient(circle,transparent 40%,rgba(255,255,255,.13) 40.4%,transparent 41%,transparent 54%,rgba(255,255,255,.1) 54.4%,transparent 55%)}
+.bal small{font-size:.72rem;letter-spacing:.13em;font-weight:700}.bal .v{font-size:2.65rem;margin:10px 0 18px}
+.chip{background:#ffffff25;border:1px solid #ffffff20;padding:6px 12px}
+.two{gap:14px}.q{border:1px solid var(--line);border-radius:19px;padding:15px 16px;box-shadow:0 7px 22px #38205b08}.q i{width:42px;height:42px;border-radius:14px}.q b{font-size:.9rem}.q span{font-size:.76rem}
+.card{border:1px solid color-mix(in srgb,var(--line) 80%,transparent);border-radius:22px;padding:20px;box-shadow:0 8px 28px #38205b08;backdrop-filter:blur(12px)}
+.ch{margin-bottom:17px}.ch h3{font-size:1rem;letter-spacing:-.02em}.tag{font-size:.75rem;font-weight:600}
+.budget{gap:22px}.ring{width:116px;height:116px}.ring b{font-size:1.25rem}.bi strong{font-size:1.55rem}
+.bars{height:160px;gap:12px}.bp{gap:4px}.bp i{max-width:20px;border-radius:8px 8px 3px 3px}.bg span{font-size:.72rem;font-weight:600}
+.tx{padding:12px 0;gap:13px}.tx .ic{width:43px;height:43px;border-radius:15px}.tx .m b{font-size:.9rem}.tx .am{font-size:.88rem}
+.nav{position:fixed;z-index:30;bottom:0;left:50%;transform:translateX(-50%);width:min(620px,calc(100% - 24px));padding:9px 12px calc(9px + env(safe-area-inset-bottom));border:1px solid var(--line);border-radius:23px 23px 0 0;background:color-mix(in srgb,var(--card) 92%,transparent);box-shadow:0 -8px 35px #28104412;backdrop-filter:blur(22px);display:flex;justify-content:space-around;align-items:center}
+.ni{min-width:62px;gap:4px;font-size:.68rem;font-weight:650;color:var(--mute);padding:6px 8px}.ni svg{width:21px;height:21px}.ni.on{color:var(--a)}.ni.on span{background:color-mix(in srgb,var(--a) 12%,transparent);border-radius:11px;padding:5px 12px}.fab{width:52px;height:52px;border-radius:18px;background:var(--grad);box-shadow:0 8px 20px #7138d155;margin-top:-25px;border:4px solid var(--bg)}
+.search{border-radius:16px}.seg{border-radius:16px}.seg button.on{box-shadow:0 4px 12px #7138d133}
+.sheet{border:1px solid var(--line);box-shadow:0 -15px 50px #140c2440}.btn{border-radius:16px}.cat{border-radius:15px}
+@media(min-width:760px){.app{padding-bottom:40px}.top{padding-top:28px}.page{display:none;max-width:900px;margin:0 auto}.page.on{display:flex}.page#p-home{display:grid;grid-template-columns:1.1fr .9fr;align-items:start;gap:18px}.page#p-home>div:first-child{grid-column:1/-1}.page#p-home>.bal{grid-column:1/-1}.page#p-home>.section-kicker{grid-column:1/-1}.page#p-home>.two{grid-column:1/-1}.page#p-home>.card:nth-of-type(5){grid-column:1}.page#p-home>.card:nth-of-type(6){grid-column:2}.page#p-home>.card:nth-of-type(7){grid-column:1/-1}.nav{position:static;transform:none;width:max-content;margin:30px auto 0;border-radius:20px;padding:8px 16px;box-shadow:0 8px 30px #28104412}.fab{margin:0 12px;border:0}.ni{min-width:82px}}
+@media(max-width:480px){.app{padding-left:17px;padding-right:17px}.top{padding-top:calc(12px + env(safe-area-inset-top))}.bal{padding:23px}.bal .v{font-size:2.35rem}.card{padding:17px}.page{gap:15px}.nav{width:calc(100% - 18px)}.ni{min-width:55px}}
+
 </style>
 </head>
 <body>
@@ -161,21 +190,21 @@ label.f{display:grid;gap:6px;margin-bottom:12px;font-size:.8rem;font-weight:600;
 </header>
 <main>
 <section class="page on" id="p-home">
-  <div><p class="sub" id="greet"></p><h1>Your money, at a glance</h1></div>
-  <div class="bal"><small>Available balance</small><div class="v" id="bal">0</div>
+  <div><p class="sub" id="greet"></p><h1>Your financial overview</h1></div>
+  <div class="bal"><small>YOUR TOTAL BALANCE</small><div class="v" id="bal">0</div>
     <div class="row"><span class="chip" id="bm"></span><span class="chip" id="bn"></span><span class="chip" id="bs"></span></div></div>
-  <div class="two">
+  <div class="section-kicker">QUICK ACTIONS</div><div class="two">
     <button class="q in" data-add="income"><i data-ic="down"></i><div><b>Add income</b><span id="sIn">0</span></div></button>
     <button class="q out" data-add="expense"><i data-ic="up"></i><div><b>Add expense</b><span id="sEx">0</span></div></button>
   </div>
   <div class="card"><div class="ch"><h3>Monthly budget</h3><span class="tag" id="btag"></span></div>
     <div class="budget"><div class="ring" id="ring"></div><div class="bi"><p>Spent this month</p><strong id="bsp">0</strong><p id="bnote"></p></div></div></div>
-  <div class="card"><div class="ch"><h3>Last 6 months</h3><div class="lg"><span><i style="background:var(--a)"></i>In</span><span><i style="background:color-mix(in srgb,var(--a) 35%,var(--bad) 65%)"></i>Out</span></div></div><div id="bars6"></div></div>
-  <div class="card"><div class="ch"><h3>Recent</h3><button class="link" data-go="history">View all</button></div><ul class="list" id="recent"></ul></div>
+  <div class="card"><div class="ch"><h3>Cash flow</h3><div class="lg"><span><i style="background:var(--a)"></i>In</span><span><i style="background:color-mix(in srgb,var(--a) 35%,var(--bad) 65%)"></i>Out</span></div></div><div id="bars6"></div></div>
+  <div class="card"><div class="ch"><h3>Recent transactions</h3><button class="link" data-go="history">View all</button></div><ul class="list" id="recent"></ul></div>
 </section>
 
 <section class="page" id="p-stats">
-  <div><h1>Stats</h1><p class="sub">See where your money goes.</p></div>
+  <div><h1>Analytics</h1><p class="sub">Understand your spending habits.</p></div>
   <div class="seg" id="range"><button class="on" data-r="week">7 days</button><button data-r="month">6 months</button></div>
   <div class="card"><div class="ch"><h3>Income vs expenses</h3></div><div id="barsR"></div></div>
   <div class="card"><div class="ch"><h3>Spending by category</h3><span class="tag">This month</span></div><div class="donut"><svg viewBox="0 0 120 120" id="donut"></svg><ul class="dl" id="dl"></ul></div></div>
@@ -183,14 +212,14 @@ label.f{display:grid;gap:6px;margin-bottom:12px;font-size:.8rem;font-weight:600;
 </section>
 
 <section class="page" id="p-history">
-  <div><h1>History</h1><p class="sub">Every transaction in one place.</p></div>
+  <div><h1>Transactions</h1><p class="sub">Your complete money activity.</p></div>
   <label class="search"><span data-ic="search" style="display:contents"></span><input id="q" placeholder="Search note or category" aria-label="Search transactions"></label>
   <div class="seg" id="flt"><button class="on" data-f="all">All</button><button data-f="income">Income</button><button data-f="expense">Expense</button></div>
   <div id="groups"></div>
 </section>
 
 <section class="page" id="p-settings">
-  <div><h1>Settings</h1><p class="sub">Make Spendly yours.</p></div>
+  <div><h1>Your profile</h1><p class="sub">Preferences and account controls.</p></div>
   <div class="card"><div class="ch"><h3>Appearance</h3></div>
     <div class="seg" id="themeSeg"><button data-t="light">Light</button><button data-t="dark">Dark</button><button data-t="auto">Auto</button></div>
     <div class="pal" id="pal"><button class="sw" data-p="violet" aria-label="Violet"></button><button class="sw" data-p="ocean" aria-label="Ocean"></button><button class="sw" data-p="emerald" aria-label="Emerald"></button><button class="sw" data-p="sunset" aria-label="Sunset"></button><button class="sw" data-p="rose" aria-label="Rose"></button><button class="sw" data-p="slate" aria-label="Slate"></button><label class="cust" title="Custom colour"><input type="color" id="custom" aria-label="Custom colour"></label></div></div>
@@ -213,10 +242,10 @@ label.f{display:grid;gap:6px;margin-bottom:12px;font-size:.8rem;font-weight:600;
 
 <nav class="nav" aria-label="Main">
   <button class="ni on" data-go="home"><span data-ic="home"></span>Home</button>
-  <button class="ni" data-go="history"><span data-ic="list"></span>History</button>
+  <button class="ni" data-go="history"><span data-ic="list"></span>Activity</button>
   <button class="fab" id="fab" aria-label="Add transaction" data-ic="plus"></button>
-  <button class="ni" data-go="stats"><span data-ic="bars"></span>Stats</button>
-  <button class="ni" data-go="settings"><span data-ic="gear"></span>Settings</button>
+  <button class="ni" data-go="stats"><span data-ic="bars"></span>Analytics</button>
+  <button class="ni" data-go="settings"><span data-ic="gear"></span>Profile</button>
 </nav>
 </div>
 
