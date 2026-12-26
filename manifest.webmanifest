@@ -1,17 +1,20 @@
 {
-  "name": "Spendly \u2014 Money Manager",
+  "name": "Spendly \u2014 Personal Finance",
   "short_name": "Spendly",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#f6f3fc",
-  "theme_color": "#713bd2",
-  "description": "A modern personal finance dashboard.",
+  "background_color": "#f1f5ff",
+  "theme_color": "#315ff4",
   "icons": [
     {
-      "src": "icon.svg",
-      "sizes": "any",
-      "type": "image/svg+xml",
-      "purpose": "any maskable"
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
     }
   ]
 }
