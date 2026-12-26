@@ -3,8 +3,8 @@
   "short_name": "Spendly",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#f1f5ff",
-  "theme_color": "#315ff4",
+  "background_color":"#0d1529",
+  "theme_color":"#0d1529",
   "icons": [
     {
       "src": "icon-192.png",
